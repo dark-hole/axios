@@ -11,9 +11,9 @@ test/module/**/package-lock.json
 backup/
 /.husky/
 .npmrc
-.env
 dist/
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
 branch_structure.json
+config.bat
