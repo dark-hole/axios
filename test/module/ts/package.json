@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "npm i --no-save --no-package-lock && npm run build && node index.js",
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "keywords": [],
   "author": "",
